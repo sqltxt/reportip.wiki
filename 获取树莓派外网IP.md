@@ -3,6 +3,6 @@
 * `crontab -e`
 [[https://raw.githubusercontent.com/wiki/sqltxt/reportip/1.png]]
 开机启动：
-`sudo -s`
-`vi /etc/rc.local`
+* `sudo -s`
+* `vi /etc/rc.local`
 [[https://raw.githubusercontent.com/wiki/sqltxt/reportip/2.png]]
