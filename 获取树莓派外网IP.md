@@ -1,6 +1,6 @@
 定时任务：
-`sudo -s`
-`crontab -e`
+* `sudo -s`
+* `crontab -e`
 [[https://raw.githubusercontent.com/wiki/sqltxt/reportip/1.png]]
 开机启动：
 `sudo -s`
