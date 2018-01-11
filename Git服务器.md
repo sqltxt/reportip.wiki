@@ -16,9 +16,10 @@
 
 # GitBash:
 ## 使用
-1. `git add .`
-2. `git commit -m "test"`
-3. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
+1. `git remote add pi git@[your IP]:/home/git/test.git`#增加远程库
+2. `git add .`
+3. `git commit -m "test"`
+4. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
 #xxx.xxx.xxx.xxx是树莓派服务器的IP地址
-4. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`
+5. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`
 ***
