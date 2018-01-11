@@ -1,0 +1,15 @@
+* 树莓派端：
+1. `sudo apt-get install wget git-core`
+2. `sudo apt-get install ssh`
+3. `sudo mkdir git `#创建一个文件夹存放git服务器的文件
+4. `cd /home/git`
+5. `mkdir test.git `#仓库名字
+6. `cd test.git`
+7. `git --bare init `#初始化仓库
+
+* GitBash:
+1. `git add .`
+2. `git commit -m "test"`
+3. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
+#xxx.xxx.xxx.xxx是树莓派服务器的IP地址
+4. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`
