@@ -1,4 +1,4 @@
-* 树莓派端：
+* 树莓派：
 1. `sudo apt-get install wget git-core`
 2. `sudo apt-get install ssh`
 3. `sudo mkdir git `#创建一个文件夹存放git服务器的文件
