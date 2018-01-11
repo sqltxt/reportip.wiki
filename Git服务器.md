@@ -1,8 +1,8 @@
 #  树莓派：
 ## 用户
-1.`adduser --system --shell /bin/bash --gecos 'git version control by pi' --group --home /home/git git`
-2.`passwd git`
-3. `su git`
+* 1.`adduser --system --shell /bin/bash --gecos 'git version control by pi' --group --home /home/git git`
+* 2.`passwd git`
+* 3.`su git`
 ## 仓库
 1. `sudo apt-get install wget git-core`
 2. `sudo apt-get install ssh`
@@ -21,3 +21,4 @@
 3. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
 #xxx.xxx.xxx.xxx是树莓派服务器的IP地址
 4. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`
+***
