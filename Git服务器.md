@@ -1,4 +1,9 @@
-* 树莓派：
+#  树莓派：
+## 用户
+1.`adduser --system --shell /bin/bash --gecos 'git version control by pi' --group --home /home/git git`
+2.`passwd git`
+3. `su git`
+## 仓库
 1. `sudo apt-get install wget git-core`
 2. `sudo apt-get install ssh`
 3. `sudo mkdir git `#创建一个文件夹存放git服务器的文件
@@ -7,7 +12,10 @@
 6. `cd test.git`
 7. `git --bare init `#初始化仓库
 
-* GitBash:
+***
+
+# GitBash:
+## 使用
 1. `git add .`
 2. `git commit -m "test"`
 3. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
