@@ -5,8 +5,6 @@
 3. `mkdir .ssh && chmod 700 .ssh`  
 4. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
 ## 仓库
-1. `sudo apt-get install wget git-core`  
-2. `sudo apt-get install ssh`#若安装ssh不需要这一步  
 3. `sudo mkdir git `#创建一个文件夹存放git服务器的文件  
 4. `cd /home/git`  
 5. `mkdir test.git `#仓库名字  
