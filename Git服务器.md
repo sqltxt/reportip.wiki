@@ -27,6 +27,5 @@
 3. `git commit -m "test"`
 4. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
 #xxx.xxx.xxx.xxx是树莓派服务器的IP地址
-5. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`` git clone git@117.8.117.129:/home/git/jx.git
-`
+5. ` git clone git@117.8.117.129:/home/git/jx.git`
 ***
