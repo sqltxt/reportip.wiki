@@ -27,4 +27,6 @@
 > 6. `git push git@[your IP]:/home/git/jx.git`
 ### 其他人
 7. `git clone git@[your IP]:/home/git/jx.git`
+8. `git config --global user.name "John Doe"`
+9. `git config --global user.email johndoe@example.com`  
 ***
