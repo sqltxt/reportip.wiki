@@ -33,3 +33,7 @@
 
 ***
 ## 关闭ssh git@gitserver登录
+1. `cat /etc/shells`  
+2. `which git-shell`  
+3. `sudo vi /etc/shells`  
+4. `sudo chsh git #输入git-shell路径，通常是/usr/bin/git-shell`
