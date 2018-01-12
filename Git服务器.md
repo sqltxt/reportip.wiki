@@ -2,9 +2,9 @@
 ## 用户
 1.`sudo adduser git`  
 2.`passwd git`  
-3.`su git`
-4. `mkdir .ssh && chmod 700 .ssh`
-1. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
+3.`su git`  
+4. `mkdir .ssh && chmod 700 .ssh`  
+5. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
 ## 仓库
 1. `sudo apt-get install wget git-core`  
 2. `sudo apt-get install ssh`#若安装ssh不需要这一步  
