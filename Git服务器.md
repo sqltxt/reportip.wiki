@@ -1,6 +1,6 @@
 #  树莓派：
 ## 用户
-> 1. `sudo adduser git`  
+> 1. `sudo adduser git`  创建时有密码
 > 2. `su git`  
 > 3. `mkdir .ssh && chmod 700 .ssh`  
 > 4. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
@@ -19,7 +19,7 @@
 > 3. `ssh-keygen -R [New IP]`  IP更改
 ## 使用
 ### 创建者
-> 1. `ssh git@[your IP]`测试链接
+> 1. `ssh git@[your IP]`测试无密码登录
 > 2. `cd test` 切换到本地库
 > 3. `git remote add origin git@[your IP]:/home/git/test.git`#增加远程库
 > 4. `git add .`
