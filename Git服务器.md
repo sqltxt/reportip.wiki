@@ -1,14 +1,14 @@
 #  树莓派：
 ## 用户
-1. `sudo adduser git`  
-2. `su git`  
-3. `mkdir .ssh && chmod 700 .ssh`  
-4. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
+> 1. `sudo adduser git`  
+> 2. `su git`  
+> 3. `mkdir .ssh && chmod 700 .ssh`  
+> 4. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
 ## 仓库
-1. `cd /home/git`  
-2. `mkdir test.git `#仓库名字  
-3. `cd test.git`  
-4. `git --bare init `#初始化仓库
+> 1. `cd /home/git`  
+> 2. `mkdir test.git `#仓库名字  
+> 3. `cd test.git`  
+> 4. `git --bare init `#初始化仓库
 
 ***
 
@@ -26,7 +26,7 @@
 > 5. `git commit -m "test"`
 > 6. `git push git@[your IP]:/home/git/jx.git`
 ### 其他人
-7. `git clone git@[your IP]:/home/git/jx.git`
-8. `git config --global user.name "John Doe"`
-9. `git config --global user.email johndoe@example.com`  
+> 7. `git clone git@[your IP]:/home/git/jx.git`
+> 8. `git config --global user.name "John Doe"`
+> 9. `git config --global user.email johndoe@example.com`  
 ***
