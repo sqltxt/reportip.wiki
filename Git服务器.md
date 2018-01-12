@@ -24,5 +24,6 @@ ssh-copy-id username@hostname将你的SSH公钥复制到远程主机，开启无
 3. `git commit -m "test"`
 4. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
 #xxx.xxx.xxx.xxx是树莓派服务器的IP地址
-5. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`
+5. `git clone ssh://xxx.xxx.xxx.xxx/~/test.git`` git clone git@117.8.117.129:/home/git/jx.git
+`
 ***
