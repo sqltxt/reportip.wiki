@@ -18,11 +18,11 @@
 > 2. `ssh-copy-id user@host`   host可以为IP（外网）
 > 3. `ssh-keygen -R [New IP]`  IP更改
 ## 使用
-1. `ssh -T git@[your IP]`测试链接
-1. `git remote add origin git@[your IP]:/home/git/test.git`#增加远程库
-2. `git add .`
-3. `git commit -m "test"`
-4. `git push git@[your IP]:/home/git/jx.git`
-#xxx.xxx.xxx.xxx是树莓派服务器的IP地址
-5. ` git clone git@[your IP]:/home/git/jx.git`
+1. `ssh git@[your IP]`测试链接
+2. `cd test` 切换到本地库
+3. `git remote add origin git@[your IP]:/home/git/test.git`#增加远程库
+4. `git add .`
+5. `git commit -m "test"`
+6. `git push git@[your IP]:/home/git/jx.git`
+7. `git clone git@[your IP]:/home/git/jx.git`
 ***
