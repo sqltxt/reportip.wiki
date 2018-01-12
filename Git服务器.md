@@ -1,7 +1,6 @@
 #  树莓派：
 ## 用户
 1.`sudo adduser git`  
-2.`passwd git`  
 3.`su git`  
 4. `mkdir .ssh && chmod 700 .ssh`  
 5. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
