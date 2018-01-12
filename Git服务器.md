@@ -15,9 +15,7 @@
 # GitBash:
 ## 公钥
 >1.  `ssh-keygen`  
->2.  `ssh-copy-id user@host`   
->3.  `ssh user@host`  
->4.  `ssh-copy-id username@hostname`将你的SSH公钥复制到远程主机，开启无密码登录 – 简单的方法
+>2.  `ssh-copy-id user@host`   host可以为IP
 ## 使用
 1. `$ ssh -T git@[your IP]`测试链接
 1. `git remote add origin git@[your IP]:/home/git/test.git`#增加远程库
