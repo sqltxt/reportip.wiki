@@ -15,7 +15,7 @@
 # GitBash:
 ## 公钥
 >1.  `ssh-keygen`  
->2.  `ssh-copy-id user@host`   host可以为IP
+>2.  `ssh-copy-id user@host`   host可以为IP（外网）
 ## 使用
 1. `$ ssh -T git@[your IP]`测试链接
 1. `git remote add origin git@[your IP]:/home/git/test.git`#增加远程库
