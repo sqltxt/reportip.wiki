@@ -16,7 +16,7 @@
 ## 公钥
 > 1. `ssh-keygen`  
 > 2. `ssh-copy-id user@host`   host可以为IP（外网）
-> 3. `ssh-keygen -R [New IP]`  IP更改
+> 3. `ssh-keygen -R [New IP]`  IP更改时使用
 ## 使用
 ### 创建者
 > 1. `ssh git@[your IP]`测试无密码登录
@@ -30,3 +30,6 @@
 > 8. `git config --global user.name "John Doe"`
 > 9. `git config --global user.email johndoe@example.com`  
 ***
+
+***
+## 关闭ssh git@gitserver登录
