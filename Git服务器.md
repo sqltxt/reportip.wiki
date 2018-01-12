@@ -16,7 +16,7 @@
 
 # GitBash:
 ## 使用
-1. `git remote add pi git@[your IP]:/home/git/test.git`#增加远程库
+1. `git remote add origin git@[your IP]:/home/git/test.git`#增加远程库
 2. `git add .`
 3. `git commit -m "test"`
 4. `git push ssh://xxx.xxx.xxx.xxx/~/test.git`
