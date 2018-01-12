@@ -5,11 +5,10 @@
 3. `mkdir .ssh && chmod 700 .ssh`  
 4. `touch .ssh/authorized_keys && chmod 600 .ssh/authorized_keys` 
 ## 仓库
-3. `sudo mkdir repositories`#创建一个文件夹存放git服务器的文件  
-4. `cd /home/git/repositories `  
-5. `mkdir test.git `#仓库名字  
-6. `cd test.git`  
-7. `git --bare init `#初始化仓库
+1. `cd /home/git`  
+2. `mkdir test.git `#仓库名字  
+3. `cd test.git`  
+4. `git --bare init `#初始化仓库
 
 ***
 
